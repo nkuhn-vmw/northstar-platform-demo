@@ -29,7 +29,7 @@ dependencies {
     implementation 'org.springframework.boot:spring-boot-starter-validation'
     implementation 'org.springframework.boot:spring-boot-starter-webmvc'
     implementation 'io.pivotal.cfenv:java-cfenv-boot:4.0.2'
-    implementation 'org.springframework.cloud:spring-cloud-bindings:2.0.4'
+    implementation 'org.springframework.cloud:spring-cloud-bindings:2.1.0'
 
     runtimeOnly 'com.h2database:h2'
     runtimeOnly 'org.postgresql:postgresql'
